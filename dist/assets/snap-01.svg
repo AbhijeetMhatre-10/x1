@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" fill="none">
+
+  <rect width="900" height="620" fill="#CA6180"/>
+  <circle cx="450" cy="310" r="240" fill="#9ED3DC" opacity="0.16"/>
+  <g stroke="#F7FFE0" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8">
+    <line x1="160" y1="210" x2="360" y2="140"/>
+    <line x1="360" y1="140" x2="540" y2="250"/>
+    <line x1="540" y1="250" x2="740" y2="165"/>
+    <line x1="160" y1="210" x2="290" y2="410"/>
+    <line x1="290" y1="410" x2="540" y2="250"/>
+    <line x1="290" y1="410" x2="620" y2="465"/>
+    <line x1="540" y1="250" x2="620" y2="465"/>
+    <line x1="740" y1="165" x2="620" y2="465"/>
+  </g>
+  <g>
+    <circle cx="160" cy="210" r="44" fill="#F7FFE0"/><circle cx="160" cy="210" r="14" fill="#CA6180"/>
+    <circle cx="360" cy="140" r="32" fill="#9ED3DC"/><circle cx="360" cy="140" r="10" fill="#3B1826"/>
+    <circle cx="540" cy="250" r="56" fill="#FCB7C7" stroke="#F7FFE0" stroke-width="5"/>
+    <path d="M540 220L547 243L570 250L547 257L540 280L533 257L510 250L533 243Z" fill="#3B1826"/>
+    <circle cx="740" cy="165" r="38" fill="#F7FFE0"/>
+    <circle cx="290" cy="410" r="36" fill="#9ED3DC" stroke="#F7FFE0" stroke-width="4"/>
+    <circle cx="620" cy="465" r="42" fill="#F7FFE0" stroke="#3B1826" stroke-width="4"/>
+  </g>
+  <rect x="44" y="42" width="210" height="44" rx="22" fill="#F7FFE0"/>
+  <text x="149" y="70" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="16" font-weight="800">RAG EMBEDDINGS</text>
+  <text x="46" y="576" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="38" font-weight="900">Vector Search Map</text>
+
+</svg>

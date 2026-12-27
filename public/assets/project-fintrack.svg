@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="bgFin" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A141E"/>
+      <stop offset="60%" stop-color="#4B1F33"/>
+      <stop offset="100%" stop-color="#CA6180"/>
+    </linearGradient>
+    <linearGradient id="cardFin" x1="200" y1="120" x2="1080" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FFE0"/>
+      <stop offset="100%" stop-color="#EFF7D8"/>
+    </linearGradient>
+    <filter id="shFin" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#1A0B12" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ED3DC"/>
+      <stop offset="100%" stop-color="#5EA7B4"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCB7C7"/>
+      <stop offset="100%" stop-color="#CA6180"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bgFin)"/>
+  <circle cx="1090" cy="140" r="240" fill="#9ED3DC" opacity="0.14"/>
+  <circle cx="180" cy="690" r="260" fill="#FCB7C7" opacity="0.16"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#F7FFE0" stroke-opacity="0.06" stroke-width="1">
+    <path d="M160 0V800M320 0V800M480 0V800M640 0V800M800 0V800M960 0V800M1120 0V800"/>
+    <path d="M0 160H1280M0 320H1280M0 480H1280M0 640H1280"/>
+  </g>
+
+  <!-- Main Dashboard Frame -->
+  <g filter="url(#shFin)">
+    <rect x="190" y="128" width="900" height="544" rx="28" fill="url(#cardFin)" stroke="#2A141E" stroke-width="4"/>
+    <!-- Window Top Bar -->
+    <rect x="190" y="128" width="900" height="54" rx="28" fill="#2A141E"/>
+    <rect x="190" y="156" width="900" height="26" fill="#2A141E"/>
+    <circle cx="230" cy="155" r="7" fill="#FCB7C7"/>
+    <circle cx="256" cy="155" r="7" fill="#9ED3DC"/>
+    <circle cx="282" cy="155" r="7" fill="#F7FFE0"/>
+    <rect x="330" y="146" width="220" height="18" rx="9" fill="#F7FFE0" opacity="0.18"/>
+    <rect x="940" y="143" width="116" height="24" rx="12" fill="#9ED3DC"/>
+    <text x="998" y="159" text-anchor="middle" fill="#2A141E" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PDF EXPORT</text>
+
+    <!-- Summary KPI Pills -->
+    <g transform="translate(230,210)">
+      <rect width="260" height="96" rx="18" fill="#FFFFFF" stroke="#2A141E" stroke-width="2.5"/>
+      <text x="22" y="34" fill="#6F4B5C" font-family="ui-monospace, monospace" font-size="12" font-weight="600">MONTHLY BALANCE</text>
+      <text x="22" y="72" fill="#2A141E" font-family="system-ui, sans-serif" font-size="30" font-weight="800">₹84,250</text>
+      <rect x="184" y="22" width="56" height="22" rx="11" fill="#9ED3DC" opacity="0.45"/>
+      <text x="212" y="37" text-anchor="middle" fill="#1F5963" font-family="ui-monospace, monospace" font-size="11" font-weight="700">+12%</text>
+    </g>
+
+    <g transform="translate(510,210)">
+      <rect width="260" height="96" rx="18" fill="#FFFFFF" stroke="#2A141E" stroke-width="2.5"/>
+      <text x="22" y="34" fill="#6F4B5C" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TOTAL SPENT</text>
+      <text x="22" y="72" fill="#CA6180" font-family="system-ui, sans-serif" font-size="30" font-weight="800">₹28,910</text>
+      <rect x="184" y="22" width="56" height="22" rx="11" fill="#FCB7C7" opacity="0.55"/>
+      <text x="212" y="37" text-anchor="middle" fill="#7D2944" font-family="ui-monospace, monospace" font-size="11" font-weight="700">-6.4%</text>
+    </g>
+
+    <g transform="translate(790,210)">
+      <rect width="260" height="96" rx="18" fill="#2A141E"/>
+      <text x="22" y="34" fill="#9ED3DC" font-family="ui-monospace, monospace" font-size="12" font-weight="600">OPENAI INSIGHT</text>
+      <rect x="22" y="49" width="192" height="10" rx="5" fill="#F7FFE0" opacity="0.85"/>
+      <rect x="22" y="67" width="142" height="10" rx="5" fill="#FCB7C7" opacity="0.85"/>
+      <circle cx="230" cy="30" r="10" fill="#FCB7C7"/>
+      <path d="M230 23L232.2 27.8L237 30L232.2 32.2L230 37L227.8 32.2L223 30L227.8 27.8Z" fill="#2A141E"/>
+    </g>
+
+    <!-- Bar Chart Panel -->
+    <g transform="translate(230,330)">
+      <rect width="530" height="304" rx="22" fill="#FFFFFF" stroke="#2A141E" stroke-width="2.5"/>
+      <text x="28" y="38" fill="#2A141E" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Cashflow Overview</text>
+      <g stroke="#2A141E" stroke-opacity="0.1" stroke-dasharray="6 6">
+        <path d="M28 90H502M28 145H502M28 200H502M28 255H502"/>
+      </g>
+      <rect x="52" y="142" width="38" height="113" rx="10" fill="url(#barCyan)"/>
+      <rect x="116" y="102" width="38" height="153" rx="10" fill="url(#barPink)"/>
+      <rect x="180" y="160" width="38" height="95" rx="10" fill="url(#barCyan)"/>
+      <rect x="244" y="82" width="38" height="173" rx="10" fill="#2A141E"/>
+      <rect x="308" y="122" width="38" height="133" rx="10" fill="url(#barPink)"/>
+      <rect x="372" y="96" width="38" height="159" rx="10" fill="url(#barCyan)"/>
+      <rect x="436" y="70" width="38" height="185" rx="10" fill="url(#barPink)"/>
+      <g fill="#6F4B5C" font-family="ui-monospace, monospace" font-size="11" text-anchor="middle">
+        <text x="71" y="280">MON</text><text x="135" y="280">TUE</text><text x="199" y="280">WED</text>
+        <text x="263" y="280">THU</text><text x="327" y="280">FRI</text><text x="391" y="280">SAT</text><text x="455" y="280">SUN</text>
+      </g>
+    </g>
+
+    <!-- Donut Chart Panel -->
+    <g transform="translate(784,330)">
+      <rect width="266" height="304" rx="22" fill="#FFFFFF" stroke="#2A141E" stroke-width="2.5"/>
+      <text x="24" y="38" fill="#2A141E" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Categories</text>
+      <circle cx="133" cy="142" r="68" stroke="#F0ECE0" stroke-width="26" fill="none"/>
+      <circle cx="133" cy="142" r="68" stroke="#CA6180" stroke-width="26" stroke-dasharray="178 427" stroke-linecap="round" transform="rotate(-90 133 142)"/>
+      <circle cx="133" cy="142" r="68" stroke="#9ED3DC" stroke-width="26" stroke-dasharray="128 427" stroke-dashoffset="-192" stroke-linecap="round" transform="rotate(-90 133 142)"/>
+      <circle cx="133" cy="142" r="68" stroke="#FCB7C7" stroke-width="26" stroke-dasharray="78 427" stroke-dashoffset="-335" stroke-linecap="round" transform="rotate(-90 133 142)"/>
+      <text x="133" y="138" text-anchor="middle" fill="#2A141E" font-family="system-ui, sans-serif" font-size="22" font-weight="900">92%</text>
+      <text x="133" y="156" text-anchor="middle" fill="#6F4B5C" font-family="ui-monospace, monospace" font-size="10">ON BUDGET</text>
+      <g transform="translate(28,238)" font-family="ui-monospace, monospace" font-size="11" fill="#2A141E">
+        <circle cx="6" cy="0" r="5" fill="#CA6180"/><text x="18" y="4">Food</text>
+        <circle cx="96" cy="0" r="5" fill="#9ED3DC"/><text x="108" y="4">Bills</text>
+        <circle cx="6" cy="24" r="5" fill="#FCB7C7"/><text x="18" y="28">Travel</text>
+        <circle cx="96" cy="24" r="5" fill="#2A141E"/><text x="108" y="28">AI APIs</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Floating Receipt Card -->
+  <g transform="translate(88,360) rotate(-9)" filter="url(#shFin)">
+    <rect width="164" height="206" rx="18" fill="#F7FFE0" stroke="#2A141E" stroke-width="3.5"/>
+    <rect x="20" y="24" width="76" height="12" rx="6" fill="#CA6180"/>
+    <rect x="20" y="54" width="124" height="8" rx="4" fill="#2A141E" opacity="0.22"/>
+    <rect x="20" y="76" width="96" height="8" rx="4" fill="#2A141E" opacity="0.22"/>
+    <rect x="20" y="98" width="114" height="8" rx="4" fill="#2A141E" opacity="0.22"/>
+    <path d="M20 130H144" stroke="#2A141E" stroke-dasharray="6 5" stroke-opacity="0.35"/>
+    <rect x="20" y="150" width="60" height="18" rx="9" fill="#9ED3DC"/>
+    <text x="50" y="163" text-anchor="middle" fill="#2A141E" font-family="ui-monospace, monospace" font-size="10" font-weight="700">SYNCED</text>
+    <rect x="96" y="152" width="48" height="14" rx="7" fill="#2A141E"/>
+  </g>
+
+  <!-- Floating Sparkle Pill -->
+  <g transform="translate(1038,540) rotate(6)" filter="url(#shFin)">
+    <rect width="168" height="58" rx="29" fill="#FCB7C7" stroke="#2A141E" stroke-width="3"/>
+    <circle cx="32" cy="29" r="14" fill="#2A141E"/>
+    <path d="M32 21L34.5 26.5L40 29L34.5 31.5L32 37L29.5 31.5L24 29L29.5 26.5Z" fill="#F7FFE0"/>
+    <text x="56" y="34" fill="#2A141E" font-family="ui-monospace, monospace" font-size="12" font-weight="800">JWT + AI</text>
+  </g>
+</svg>

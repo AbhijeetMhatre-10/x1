@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="bgN8n" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E0E15"/>
+      <stop offset="55%" stop-color="#2A141E"/>
+      <stop offset="100%" stop-color="#481D31"/>
+    </linearGradient>
+    <filter id="glowPink" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="nodeSh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0E060A" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bgN8n)"/>
+
+  <!-- Dotted Canvas Background -->
+  <pattern id="dotGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.5" fill="#F7FFE0" opacity="0.16"/>
+  </pattern>
+  <rect width="1280" height="800" fill="url(#dotGrid)"/>
+
+  <circle cx="640" cy="390" r="270" fill="#CA6180" opacity="0.18"/>
+  <circle cx="960" cy="220" r="180" fill="#9ED3DC" opacity="0.14"/>
+  <circle cx="320" cy="560" r="180" fill="#FCB7C7" opacity="0.14"/>
+
+  <!-- Glowing Curved Pipes -->
+  <g fill="none" stroke-width="4.5" stroke-linecap="round">
+    <path d="M294 388 C385 388, 395 388, 480 388" stroke="#9ED3DC" filter="url(#glowCyan)"/>
+    <path d="M640 482 C640 538, 640 538, 640 572" stroke="#FCB7C7" filter="url(#glowPink)"/>
+    <path d="M800 356 C868 356, 868 214, 938 214" stroke="#FCB7C7" filter="url(#glowPink)"/>
+    <path d="M800 388 C868 388, 868 394, 938 394" stroke="#9ED3DC" filter="url(#glowCyan)"/>
+    <path d="M800 420 C868 420, 868 574, 938 574" stroke="#F7FFE0" opacity="0.85"/>
+  </g>
+
+  <!-- Animated-style Signal Dots on Pipes -->
+  <circle cx="386" cy="388" r="7" fill="#F7FFE0"/>
+  <circle cx="872" cy="272" r="7" fill="#FCB7C7"/>
+  <circle cx="876" cy="391" r="7" fill="#9ED3DC"/>
+  <circle cx="872" cy="512" r="7" fill="#F7FFE0"/>
+
+  <!-- Trigger Node -->
+  <g transform="translate(106,318)" filter="url(#nodeSh)">
+    <rect width="188" height="140" rx="24" fill="#F7FFE0" stroke="#9ED3DC" stroke-width="3"/>
+    <rect x="24" y="24" width="44" height="44" rx="14" fill="#2A141E"/>
+    <path d="M46 36L54 46H48L46 56L38 46H44L46 36Z" fill="#9ED3DC"/>
+    <text x="24" y="96" fill="#2A141E" font-family="system-ui, sans-serif" font-size="16" font-weight="900">Webhook Trigger</text>
+    <text x="24" y="118" fill="#6F4B5C" font-family="ui-monospace, monospace" font-size="11">USER PROMPT</text>
+    <circle cx="188" cy="70" r="8" fill="#9ED3DC" stroke="#2A141E" stroke-width="3"/>
+  </g>
+
+  <!-- Center AI Agent Node (Gemini) -->
+  <g transform="translate(480,294)" filter="url(#nodeSh)">
+    <rect width="320" height="188" rx="30" fill="#CA6180" stroke="#F7FFE0" stroke-width="4"/>
+    <circle cx="56" cy="64" r="28" fill="#F7FFE0"/>
+    <path d="M56 46L61.5 58.5L74 64L61.5 69.5L56 82L50.5 69.5L38 64L50.5 58.5Z" fill="#CA6180"/>
+    <text x="102" y="59" fill="#F7FFE0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">AUTONOMOUS CORE</text>
+    <text x="102" y="85" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="24" font-weight="900">Gemini Agent</text>
+    <rect x="28" y="120" width="264" height="40" rx="20" fill="#2A141E" opacity="0.5"/>
+    <text x="160" y="145" text-anchor="middle" fill="#9ED3DC" font-family="ui-monospace, monospace" font-size="12" font-weight="700">PLAN · ROUTE · EXECUTE</text>
+    <circle cx="0" cy="94" r="9" fill="#9ED3DC" stroke="#F7FFE0" stroke-width="3"/>
+    <circle cx="160" cy="188" r="9" fill="#FCB7C7" stroke="#F7FFE0" stroke-width="3"/>
+    <circle cx="320" cy="62" r="8" fill="#FCB7C7" stroke="#F7FFE0" stroke-width="2.5"/>
+    <circle cx="320" cy="94" r="8" fill="#9ED3DC" stroke="#F7FFE0" stroke-width="2.5"/>
+    <circle cx="320" cy="126" r="8" fill="#F7FFE0" stroke="#2A141E" stroke-width="2.5"/>
+  </g>
+
+  <!-- Redis Memory Node -->
+  <g transform="translate(520,572)" filter="url(#nodeSh)">
+    <rect width="240" height="114" rx="22" fill="#2A141E" stroke="#FCB7C7" stroke-width="3"/>
+    <rect x="22" y="28" width="42" height="58" rx="12" fill="#FCB7C7" opacity="0.22"/>
+    <ellipse cx="43" cy="44" rx="14" ry="5" fill="#FCB7C7"/>
+    <path d="M29 44V58C29 61 35 63 43 63C51 63 57 61 57 58V44" stroke="#FCB7C7" stroke-width="2.5"/>
+    <path d="M29 58V72C29 75 35 77 43 77C51 77 57 75 57 72V58" stroke="#FCB7C7" stroke-width="2.5"/>
+    <text x="82" y="54" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Redis Memory</text>
+    <text x="82" y="76" fill="#FCB7C7" font-family="ui-monospace, monospace" font-size="11">SESSION CONTEXT</text>
+    <circle cx="120" cy="0" r="8" fill="#FCB7C7" stroke="#2A141E" stroke-width="3"/>
+  </g>
+
+  <!-- Tool Nodes (Right Stack) -->
+  <g transform="translate(938,154)" filter="url(#nodeSh)">
+    <rect width="236" height="120" rx="22" fill="#2A141E" stroke="#FCB7C7" stroke-width="2.5"/>
+    <circle cx="44" cy="60" r="22" fill="#FCB7C7"/>
+    <circle cx="41" cy="57" r="8" stroke="#2A141E" stroke-width="3" fill="none"/>
+    <path d="M47 63L54 70" stroke="#2A141E" stroke-width="3" stroke-linecap="round"/>
+    <text x="82" y="56" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="18" font-weight="800">SerpApi</text>
+    <text x="82" y="78" fill="#FCB7C7" font-family="ui-monospace, monospace" font-size="11">LIVE WEB SEARCH</text>
+    <circle cx="0" cy="60" r="7" fill="#FCB7C7"/>
+  </g>
+
+  <g transform="translate(938,334)" filter="url(#nodeSh)">
+    <rect width="236" height="120" rx="22" fill="#2A141E" stroke="#9ED3DC" stroke-width="2.5"/>
+    <circle cx="44" cy="60" r="22" fill="#9ED3DC"/>
+    <rect x="34" y="47" width="20" height="26" rx="4" fill="#2A141E"/>
+    <path d="M38 55H50M38 61H50M38 67H45" stroke="#F7FFE0" stroke-width="2" stroke-linecap="round"/>
+    <text x="82" y="56" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Google Docs</text>
+    <text x="82" y="78" fill="#9ED3DC" font-family="ui-monospace, monospace" font-size="11">AUTO BRIEF WRITER</text>
+    <circle cx="0" cy="60" r="7" fill="#9ED3DC"/>
+  </g>
+
+  <g transform="translate(938,514)" filter="url(#nodeSh)">
+    <rect width="236" height="120" rx="22" fill="#2A141E" stroke="#F7FFE0" stroke-width="2.5"/>
+    <circle cx="44" cy="60" r="22" fill="#F7FFE0"/>
+    <rect x="33" y="49" width="22" height="22" rx="4" stroke="#2A141E" stroke-width="2.5" fill="none"/>
+    <path d="M33 56H55M38 46V51M50 46V51" stroke="#2A141E" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="82" y="56" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Calendar</text>
+    <text x="82" y="78" fill="#F7FFE0" opacity="0.75" font-family="ui-monospace, monospace" font-size="11">SMART SCHEDULER</text>
+    <circle cx="0" cy="60" r="7" fill="#F7FFE0"/>
+  </g>
+
+  <!-- Subtle Sparkles -->
+  <path d="M398 206L404 220L418 226L404 232L398 246L392 232L378 226L392 220Z" fill="#F7FFE0" opacity="0.8"/>
+  <path d="M846 112L851 124L863 129L851 134L846 146L841 134L829 129L841 124Z" fill="#9ED3DC" opacity="0.85"/>
+  <path d="M210 612L214 622L224 626L214 630L210 640L206 630L196 626L206 622Z" fill="#FCB7C7" opacity="0.85"/>
+</svg>

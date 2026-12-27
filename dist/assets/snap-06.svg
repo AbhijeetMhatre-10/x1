@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" fill="none">
+
+  <rect width="920" height="560" fill="#F7FFE0"/>
+  <g>
+    <rect x="34" y="34" width="204" height="492" rx="28" fill="#CA6180"/>
+    <text x="136" y="468" text-anchor="middle" fill="#F7FFE0" font-family="ui-monospace, monospace" font-size="22" font-weight="800">#CA6180</text>
+    <text x="136" y="498" text-anchor="middle" fill="#FCB7C7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">BERRY BASE</text>
+
+    <rect x="252" y="34" width="204" height="492" rx="28" fill="#F7FFE0" stroke="#3B1826" stroke-width="4"/>
+    <text x="354" y="468" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="22" font-weight="800">#F7FFE0</text>
+    <text x="354" y="498" text-anchor="middle" fill="#CA6180" font-family="system-ui, sans-serif" font-size="14" font-weight="700">LIGHT CREAM</text>
+
+    <rect x="470" y="34" width="204" height="492" rx="28" fill="#9ED3DC"/>
+    <text x="572" y="468" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="22" font-weight="800">#9ED3DC</text>
+    <text x="572" y="498" text-anchor="middle" fill="#3B1826" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ARCH CYAN</text>
+
+    <rect x="688" y="34" width="198" height="492" rx="28" fill="#FCB7C7"/>
+    <text x="787" y="468" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="22" font-weight="800">#FCB7C7</text>
+    <text x="787" y="498" text-anchor="middle" fill="#CA6180" font-family="system-ui, sans-serif" font-size="14" font-weight="700">BLUSH PINK</text>
+  </g>
+
+</svg>

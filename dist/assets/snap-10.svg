@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" fill="none">
+
+  <rect width="700" height="700" fill="#CA6180"/>
+  <g transform="translate(110,120)">
+    <rect x="0" y="0" width="480" height="92" rx="22" fill="#F7FFE0" stroke="#3B1826" stroke-width="4"/>
+    <text x="240" y="55" text-anchor="middle" fill="#3B1826" font-family="system-ui, sans-serif" font-size="24" font-weight="900">UI · REACT + TAILWIND V4</text>
+
+    <rect x="0" y="122" width="480" height="92" rx="22" fill="#9ED3DC" stroke="#3B1826" stroke-width="4"/>
+    <text x="240" y="177" text-anchor="middle" fill="#3B1826" font-family="system-ui, sans-serif" font-size="24" font-weight="900">STATE · REDUX TOOLKIT</text>
+
+    <rect x="0" y="244" width="480" height="92" rx="22" fill="#FCB7C7" stroke="#3B1826" stroke-width="4"/>
+    <text x="240" y="299" text-anchor="middle" fill="#3B1826" font-family="system-ui, sans-serif" font-size="24" font-weight="900">API · NODE + EXPRESS</text>
+
+    <rect x="0" y="366" width="480" height="92" rx="22" fill="#3B1826" stroke="#F7FFE0" stroke-width="4"/>
+    <text x="240" y="421" text-anchor="middle" fill="#F7FFE0" font-family="system-ui, sans-serif" font-size="24" font-weight="900">DATA · MONGODB + REDIS</text>
+  </g>
+
+</svg>

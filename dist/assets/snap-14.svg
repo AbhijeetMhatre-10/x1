@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" fill="none">
+
+  <rect width="880" height="560" fill="#FCB7C7"/>
+  <rect x="54" y="68" width="772" height="424" rx="34" fill="#F7FFE0" stroke="#3B1826" stroke-width="4"/>
+  <text x="104" y="136" fill="#3B1826" font-family="system-ui, sans-serif" font-size="28" font-weight="900">End-to-End Deploy Flow</text>
+  <g transform="translate(104,210)">
+    <rect x="0" y="0" width="144" height="144" rx="26" fill="#CA6180"/>
+    <text x="72" y="80" text-anchor="middle" fill="#F7FFE0" font-family="ui-monospace, monospace" font-size="20" font-weight="800">GIT</text>
+    <path d="M158 72 H198" stroke="#3B1826" stroke-width="6" stroke-linecap="round"/>
+
+    <rect x="210" y="0" width="144" height="144" rx="26" fill="#9ED3DC"/>
+    <text x="282" y="80" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="20" font-weight="800">VITE</text>
+    <path d="M368 72 H408" stroke="#3B1826" stroke-width="6" stroke-linecap="round"/>
+
+    <rect x="420" y="0" width="144" height="144" rx="26" fill="#FCB7C7" stroke="#3B1826" stroke-width="3"/>
+    <text x="492" y="80" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="18" font-weight="800">VERCEL</text>
+
+    <rect x="578" y="28" width="96" height="88" rx="22" fill="#3B1826"/>
+    <text x="626" y="79" text-anchor="middle" fill="#F7FFE0" font-family="ui-monospace, monospace" font-size="18" font-weight="800">LIVE</text>
+  </g>
+
+</svg>

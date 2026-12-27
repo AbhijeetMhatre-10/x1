@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 840" fill="none">
+
+  <rect width="640" height="840" fill="#3B1826"/>
+  <rect x="86" y="130" width="468" height="468" rx="40" fill="#9ED3DC" fill-opacity="0.14" stroke="#F7FFE0" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M86 210 V130 H166 M474 130 H554 V210 M554 518 V598 H474 M166 598 H86 V518" stroke="#FCB7C7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="320" cy="364" r="126" fill="#CA6180"/>
+  <path d="M320 264L344 340L420 364L344 388L320 464L296 388L220 364L296 340Z" fill="#F7FFE0"/>
+  <rect x="86" y="362" width="468" height="6" fill="#9ED3DC"/>
+  <rect x="120" y="654" width="400" height="82" rx="41" fill="#F7FFE0"/>
+  <text x="320" y="704" text-anchor="middle" fill="#3B1826" font-family="ui-monospace, monospace" font-size="22" font-weight="800">GEMINI VISION SCAN</text>
+
+</svg>
